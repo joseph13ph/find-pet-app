@@ -1,0 +1,12 @@
+{
+  "name": "find-pet-functions",
+  "description": "Envía notificaciones push cuando llega un mensaje nuevo",
+  "engines": {
+    "node": "20"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "firebase-admin": "^12.7.0",
+    "firebase-functions": "^6.1.0"
+  }
+}

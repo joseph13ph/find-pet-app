@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "958756408568",
+    "project_id": "mascotas-perdidas-38392",
+    "storage_bucket": "mascotas-perdidas-38392.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:958756408568:android:4561dc4def10467885bf0d",
+        "android_client_info": {
+          "package_name": "com.mascotasperdidas.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "958756408568-c6g8625u541ie80edvcdk5bsk0110e0v.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mascotasperdidas.app",
+            "certificate_hash": "7d8c395b2c40bf3a4d2125c3c331d556e6f0158c"
+          }
+        },
+        {
+          "client_id": "958756408568-ocsvj9n72i1i8kotdudkjjbga8em3vjj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwFQ_M57izq9mTNaw0weRigtsAS5gWJWI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "958756408568-ocsvj9n72i1i8kotdudkjjbga8em3vjj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

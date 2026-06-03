@@ -1,0 +1,8 @@
+{
+  "name": "Find Pet",
+  "short_name": "Find Pet",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F8F9FA",
+  "theme_color": "#1ABC9C"
+}

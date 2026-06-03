@@ -1,0 +1,48 @@
+name: find_pet
+description: Aplicacion Flutter para reportar y encontrar mascotas.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+  firebase_core: ^3.15.1
+  firebase_auth: ^5.6.2
+  cloud_firestore: ^5.6.11
+  firebase_storage: ^12.4.9
+  supabase_flutter: ^2.9.1
+  image_picker: ^1.1.2
+  intl: ^0.19.0
+  uuid: ^4.5.1
+  cached_network_image: ^3.4.1
+  flutter_facebook_auth: ^7.1.2
+  google_sign_in: ^6.2.2
+  shared_preferences: ^2.2.2
+  url_launcher: ^6.3.1
+  audioplayers: ^6.1.0
+  firebase_messaging: ^15.1.7
+  flutter_local_notifications: ^17.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: logoapk.png
+  adaptive_icon_foreground: logoapk.png
+  adaptive_icon_background: "#2DD4BF"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - logoapk.png
+    - imagen arriba de menu.png

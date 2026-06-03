@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Find Pet</string>
+    <string name="facebook_app_id">2066883963858662</string>
+    <string name="fb_login_protocol_scheme">fb2066883963858662</string>
+    <string name="facebook_client_token">1690c5f8d5cca968212ed487f4277a63</string>
+</resources>

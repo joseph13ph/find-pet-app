@@ -1,0 +1,21 @@
+flowchart TD
+    subgraph Frontend - App Movil Flutter
+        UI[Interfaz de Usuario]
+        Provider[Gestor de Estado]
+        Services[Lógica de Negocio]
+        
+        UI <--> Provider
+        Provider <--> Services
+    end
+    
+    subgraph Backend as a Service
+        Auth[Firebase Auth]
+        DB[(Firebase Firestore)]
+        Storage[(Supabase Storage)]
+        Messaging[Firebase Messaging]
+    end
+    
+    Services -->|Registro / Login| Auth
+    Services <-->|Lee / Escribe JSON| DB
+    Services -->|Sube / Lee Imágenes| Storage
+    Messaging -->|Notificaciones| UI

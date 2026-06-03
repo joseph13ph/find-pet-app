@@ -1,0 +1,33 @@
+flowchart LR
+    User([Usuario / Dueño de Mascota])
+    
+    subgraph Aplicacion Find Pet
+        UC1([Registrarse / Iniciar Sesión])
+        UC2([Reportar Mascota Perdida])
+        UC3([Reportar Mascota Encontrada])
+        UC4([Consultar Publicaciones])
+        UC5([Chatear con otro usuario])
+        UC6([Recibir Notificaciones Push])
+    end
+    
+    subgraph Servicios en la Nube
+        Firebase([Autenticación Firebase])
+        Firestore([Base de Datos Firestore])
+        Supabase([Almacenamiento Supabase])
+    end
+    
+    User --> UC1
+    User --> UC2
+    User --> UC3
+    User --> UC4
+    User --> UC5
+    
+    UC1 -->|Autentica| Firebase
+    UC2 -->|Guarda Datos| Firestore
+    UC2 -->|Sube Foto| Supabase
+    UC3 -->|Guarda Datos| Firestore
+    UC3 -->|Sube Foto| Supabase
+    UC4 -->|Lee Reportes| Firestore
+    UC5 -->|Guarda Mensaje| Firestore
+    Firestore -->|Dispara| UC6
+    UC6 -.->|Avisa| User
